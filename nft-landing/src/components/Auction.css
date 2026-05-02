@@ -1,0 +1,115 @@
+.auction-section {
+  padding: 80px 24px;
+}
+
+.auction-layout {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+
+.auction-image-container {
+  flex: 1;
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+
+.auction-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.auction-img:hover {
+  transform: scale(1.03);
+}
+
+.auction-details {
+  flex: 1;
+}
+
+.auction-artist {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 40px;
+}
+
+.artist-label {
+  color: var(--text-secondary);
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+.auction-artist h4 {
+  font-size: 18px;
+}
+
+.auction-bid-box {
+  display: flex;
+  justify-content: space-between;
+  padding: 30px;
+  margin-bottom: 40px;
+}
+
+.bid-current p {
+  color: var(--text-secondary);
+  margin-bottom: 10px;
+}
+
+.bid-current h3 {
+  font-size: 32px;
+  margin-bottom: 5px;
+}
+
+.usd-val {
+  font-size: 14px;
+}
+
+.bid-timer p {
+  color: var(--text-secondary);
+  margin-bottom: 10px;
+}
+
+.countdown {
+  display: flex;
+  gap: 15px;
+}
+
+.time-block {
+  text-align: center;
+}
+
+.time-block h4 {
+  font-size: 24px;
+  background: var(--card-bg);
+  padding: 10px 15px;
+  border-radius: 8px;
+  margin-bottom: 5px;
+}
+
+.time-block span {
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.btn-large {
+  padding: 18px 40px;
+  font-size: 18px;
+  width: 100%;
+}
+
+@media (max-width: 992px) {
+  .auction-layout {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 576px) {
+  .auction-bid-box {
+    flex-direction: column;
+    gap: 30px;
+  }
+}
